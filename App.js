@@ -16,7 +16,7 @@ console.log(parent);
 //   "h1",
 //   { id: "heading", xyz: "abc" },
 //   "Hello World From React!",
-// );
+// );`
 
 // console.log(heading);// object
 
